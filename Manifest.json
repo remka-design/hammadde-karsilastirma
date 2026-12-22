@@ -1,0 +1,13 @@
+
+{
+  "name": "Hammadde Karşılaştırma",
+  "short_name": "Hammadde",
+  "description": "Akıllı hammadde eşdeğerlik kontrolü",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#17365d",
+  "orientation": "portrait",
+  "lang": "tr"
+}
