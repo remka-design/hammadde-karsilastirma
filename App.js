@@ -47,3 +47,11 @@ compareButton.addEventListener("click", function () {
     <p>Fotoğraflar yüklendi. Hammadde okuma ve teknik karşılaştırma modülü bir sonraki aşamada eklenecek.</p>
   `;
 });
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error("PWA kayıt hatası:", error));
+  });
+}
+
