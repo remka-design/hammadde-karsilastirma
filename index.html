@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17365d">
+  <meta name="description" content="Hammadde karşılaştırma uygulaması">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Hammadde Karşılaştırma</title>
+</head>
+<body>
+  <header>
+    <h1>Hammadde Karşılaştırma</h1>
+    <p>Akıllı teknik eşdeğerlik kontrolü</p>
+  </header>
+
+  <main>
+    <section class="upload-area">
+      <h2>1. Hammadde listesini yükle</h2>
+      <label for="photo1">Birinci fotoğraf</label>
+      <input id="photo1" type="file" accept="image/*" capture="environment">
+      <img id="preview1" alt="Birinci fotoğraf önizlemesi">
+    </section>
+
+    <section class="upload-area">
+      <h2>2. Karşılaştırılacak listeyi yükle</h2>
+      <label for="photo2">İkinci fotoğraf</label>
+      <input id="photo2" type="file" accept="image/*" capture="environment">
+      <img id="preview2" alt="İkinci fotoğraf önizlemesi">
+    </section>
+
+    <button id="compare">HAMMADDELERİ KARŞILAŞTIR</button>
+
+    <section id="results">
+      <h2>Karşılaştırma sonuçları</h2>
+      <p>Henüz karşılaştırma yapılmadı.</p>
+    </section>
+  </main>
+
+  <footer>Hammadde Karşılaştırma Sistemi</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
