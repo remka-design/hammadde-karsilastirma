@@ -108,3 +108,16 @@ footer {
   margin-top: 15px;
   background: #f1f5f9;
 }
+#results pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#compare:disabled {
+  opacity: 0.6;
+}
