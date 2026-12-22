@@ -98,3 +98,13 @@ footer {
   color: #64748b;
   font-size: 12px;
 }
+
+.upload-area img {
+  display: none;
+  width: 100%;
+  height: auto;
+  max-height: 350px;
+  object-fit: contain;
+  margin-top: 15px;
+  background: #f1f5f9;
+}
